@@ -19,10 +19,10 @@ def main(zipfilename, dictionary):
         password = p.strip('\n')
         counter = counter + 1
         if counter % 10000 == 0:
-            print "[+] {} password checked so far...".format(counter)
+            print("[+] {} password checked so far...".format(counter))
         try:
             zip_file.extractall(pwd=password)
-            print 'Password found: %s' % password
+            print('Password found: %s' % password)
         except:
             pass
 
@@ -36,4 +36,4 @@ if __name__ == '__main__':
     try:
         main(args.zipfilename, args.wordlist)
     except:
-        print "[-] arguments error :("
+        print("[-] arguments error :(")
